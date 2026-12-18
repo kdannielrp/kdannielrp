@@ -1,16 +1,22 @@
-<h1 align="center">Hi , I'm Danniel Rojas <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<p align="center">
-</p>
-<picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+# Hi, I'm Danniel Rojas 👋
 
-<picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
+Computer Engineering student at **PUCP** (Pontificia Universidad Católica del Perú),
+currently in General Studies in Science. Based in Lima, Peru.
 
-<br><br>
+I like building software that solves real problems, and I'm especially
+interested in **games** and **apps**.
 
-- :school: I am a `rookie` at [General studies Science]([http://suez.edu.eg/ar/%d9%83%d9%84%d9%8a%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d8%b3%d8%a8%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa/](https://estudios-generales-ciencias.pucp.edu.pe/plan_estudio/ingenieria-informatica/)) at [Pontifical Catholic University of Peru
-]([http://suez.edu.eg/ar/](https://www.pucp.edu.pe/)).
-- :technologist: I love using Software as a solution for every `Problem`.
-- :computer: I am a competitive programmer at `Python`, `HTML`, `CSS`.
-- :student: I’m currently learning `Computer Science` and `Software Engineering`.
-- :nerd_face: Always `learning new things`.
-<br>
+## 🔭 What I'm doing now
+- Learning **C** and programming fundamentals
+- Learning **Python**
+- Volunteering at **Mi Beca**, researching scholarship opportunities for Peruvian students
+
+## 🛠️ Tools I'm learning
+C · Python · HTML/CSS (basics) · Git & GitHub
+
+## 🚀 Coming soon
+My first projects: console games in C and small Python tools. I'll share them here as I build them.
+
+## 📫 Contact
+- LinkedIn: [linkedin.com/in/kdannielrp](https://www.linkedin.com/in/kdannielrp/)
+- Email: kdannielrp@gmail.com
